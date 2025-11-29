@@ -1,0 +1,12 @@
+{
+  "name": "amazing_portfolio",
+  "version": "1.0.0",
+  "description": "hey it's anand here",
+  "license": "ISC",
+  "author": "atul anand",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    
+  }
+}
